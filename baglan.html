@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Eden Bulur Yorum</title>
+</head>
+<body>
+<p>Bağlantı bu bilgisayardaki araca iletiliyor. Araç açık değilse bu sayfayı kapatabilirsin.</p>
+<script>
+// Facebook izin dönüşünü yalnız ziyaretçinin kendi bilgisayarında çalışan araca iletir; hiçbir şey saklamaz.
+if (new URLSearchParams(location.search).has('state')) location.replace('http://localhost:8791/donus' + location.search);
+</script>
+</body>
+</html>
